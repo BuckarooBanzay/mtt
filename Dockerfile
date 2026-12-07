@@ -1,4 +1,4 @@
-FROM ghcr.io/luanti-org/luanti:5.18.0
+FROM ghcr.io/luanti-org/luanti:5.18.1
 USER root
 
 RUN apk add --no-cache bash git lua-dev luarocks &&\
